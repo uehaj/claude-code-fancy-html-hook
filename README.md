@@ -76,8 +76,6 @@ chmod +x ~/.claude/hooks/on-md-write.sh
 └── settings.example.json      # hook 登録例
 ```
 
-Zenn 記事のソースは別リポジトリで管理しています: [uehaj/zenn-articles](https://github.com/uehaj/zenn-articles)
-
 ## ライセンス
 
 MIT
