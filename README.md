@@ -21,7 +21,7 @@ on-md-write.sh
    └─ open でブラウザに表示
 ```
 
-詳細は Zenn 記事を参照: [人間がMarkdownを書いたり修正しない時代に、Claude Code hookでドキュメントを自動でファンシーHTML化する](https://github.com/uehaj/zenn-articles/blob/main/articles/claude-code-fancy-html-hook.md)（リポジトリ: [uehaj/zenn-articles](https://github.com/uehaj/zenn-articles)）
+詳細は Zenn 記事を参照: [人間がMarkdownを書いたり修正しない時代に、Claude Code hookでドキュメントを自動でファンシーHTML化する](https://github.com/uehaj/zenn-articles/blob/main/articles/claude-code-fancy-html-hook.md)
 
 ## 必要なもの
 
