@@ -21,7 +21,7 @@ on-md-write.sh
    └─ open でブラウザに表示
 ```
 
-詳細は [`articles/claude-code-fancy-html-hook.md`](articles/claude-code-fancy-html-hook.md)（Zenn 記事）を参照。
+詳細は Zenn 記事を参照: [人間がMarkdownを書いたり修正しない時代に、Claude Code hookでドキュメントを自動でファンシーHTML化する](https://github.com/uehaj/zenn-articles/blob/main/articles/claude-code-fancy-html-hook.md)（リポジトリ: [uehaj/zenn-articles](https://github.com/uehaj/zenn-articles)）
 
 ## 必要なもの
 
@@ -72,20 +72,11 @@ chmod +x ~/.claude/hooks/on-md-write.sh
 ├── README.md
 ├── hooks/
 │   └── on-md-write.sh        # 本体スクリプト
-├── articles/
-│   └── claude-code-fancy-html-hook.md   # Zenn 記事(下書き)
 ├── images/                    # スクリーンショット置き場
-├── settings.example.json      # hook 登録例
-└── package.json               # zenn-cli (npx zenn preview 用)
+└── settings.example.json      # hook 登録例
 ```
 
-## Zenn プレビュー
-
-```bash
-npm install
-npx zenn preview
-# → http://localhost:8000/
-```
+Zenn 記事のソースは別リポジトリで管理しています: [uehaj/zenn-articles](https://github.com/uehaj/zenn-articles)
 
 ## ライセンス
 
